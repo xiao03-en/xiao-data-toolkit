@@ -73,3 +73,8 @@ xiao-data-toolkit/
 ## 许可
 
 MIT License
+
+
+
+## 关于作者
+数据分析方向,通过本项目练习 Python 数据清洗与 Git/GitHub 协作。
